@@ -4,8 +4,7 @@ Date: 20/12/2025
 Today, I worked on the basic structure of the RAM system of the risc-cpu project. I know that RAM is not part of the CPU, however I have to store machine code somewhere.
 
 <img width="1758" height="583" alt="label_1" src="https://github.com/user-attachments/assets/c0e8de84-8e46-40cd-8bf0-9aee4d975cfd" />
-Note: s1 is purely for switching the displays on. s2 is for the "always-on" input flags, discussed below.
-
+-# Note: s1 is purely for switching the displays on. s2 is for the "always-on" input flags, discussed below.
 
 I began by creating the Pointer System, using a 1 Bit 1:8 Demultiplexer to choose which register should have the "SET" flag toggled. This would allow the INPUT buffer (which had the "LOAD" flag always-on.) to copy data to the target register.
 The reason for this is that in the game "Build Logic", there cannot be multiple inputs, however there can be multiple outputs. Therefore, I am using buffers for INPUT and OUTPUT.

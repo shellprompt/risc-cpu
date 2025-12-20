@@ -4,7 +4,7 @@ Date: 20/12/2025
 Today, I worked on the basic structure of the RAM system of the risc-cpu project. I know that RAM is not part of the CPU, however I have to store machine code somewhere.
 
 <img width="1758" height="583" alt="label_1" src="https://github.com/user-attachments/assets/c0e8de84-8e46-40cd-8bf0-9aee4d975cfd" />
-[^1] Note: s1 is purely for switching the displays on. s2 is for the "always-on" input flags, discussed below.
+[^1]: Note: s1 is purely for switching the displays on. s2 is for the "always-on" input flags, discussed below.
 
 ---
 

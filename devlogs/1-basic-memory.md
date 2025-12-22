@@ -16,8 +16,8 @@ The "V" input for the Demultiplexer is the value, which is set to 1 by the user 
 I am also using an 8 Bit 8:1 Multiplexer to "load" the data when reading. All registers in this 8 byte module have the "LOAD" flag always-on. I also have the OUTPUT buffer's "SET" flag always-on, but the "LOAD" flag is controlled based on a user input.
 The reason for this is that if S1, S2 and S3 are 000, the demux will load the data on the PTR 0 Register, which we do not want.
 
-![image1](assets/devlog-1_label_3.png)
+![image3](assets/devlog-1_label_3.png)
 
 The registers are arranged like this, synonymous to the layout of the inputs for the multiplexer.
 
-![image1](assets/devlog-1_label_2.png)
+![image2](assets/devlog-1_label_2.png)
